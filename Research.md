@@ -13,5 +13,8 @@ NES.css
 Demo Website:  https://nostalgic-css.github.io/NES.css/  
 I really like the look of the mouse pointer 
 
+https://developer.apple.com/app-extensions/  
+https://www.esparkinfo.com/blog/imessage-extension-with-react-native  
+https://medium.com/lisk-blog/we-built-an-imessage-extension-for-our-react-native-based-mobile-app-now-you-can-too-495beb8e6047  
 
 
