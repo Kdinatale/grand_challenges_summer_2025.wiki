@@ -16,5 +16,7 @@ I really like the look of the mouse pointer
 https://developer.apple.com/app-extensions/  
 https://www.esparkinfo.com/blog/imessage-extension-with-react-native  
 https://medium.com/lisk-blog/we-built-an-imessage-extension-for-our-react-native-based-mobile-app-now-you-can-too-495beb8e6047  
-
+https://github.com/LightcurveHQ/react-native-imessage-extension  
+https://medium.com/@jankammerath/inside-imessage-extensions-the-quirky-world-of-apples-niche-development-tools-32520fc1f5a7  
+https://medium.com/swift-programming/learn-how-to-build-an-imessage-app-with-swift-7b106ce9b033  
 
