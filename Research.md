@@ -1,1 +1,17 @@
-**To be completed**
+An idea for the closet application is to make the mobile application style similar to the retro closet application in the Clueless movie. 
+ 
+![image](https://github.com/user-attachments/assets/5b946b59-5d34-439f-bf67-0c304eb307c1)  
+
+Image Source: https://medium.com/@zephyrgirlblog/fashion-apps-that-are-like-the-clueless-movie-computer-program-3ec53a86a56c  
+
+Retro CSS Framework Resources:  
+
+https://dev.to/khangnd/10-retro-css-frameworks-to-relive-your-childhood-nph  
+https://codeburst.io/10-amazing-and-retro-css-kits-24612169f550  
+
+NES.css  
+Demo Website:  https://nostalgic-css.github.io/NES.css/  
+I really like the look of the mouse pointer 
+
+
+
