@@ -72,8 +72,25 @@ https://github.com/nadermx/backgroundremover command line tool. Created 4 years 
 
 Reddit Suggestions:  
 
+https://www.reddit.com/r/FlutterDev/comments/1gkaff1/free_background_remover_api_recommendations/  
+
 <img width="1066" alt="Screenshot 2025-05-21 at 3 29 00 PM" src="https://github.com/user-attachments/assets/3c2d40c0-1346-4474-a4a7-0babb8f49ba9" />  
 
+<img width="772" alt="Screenshot 2025-05-21 at 3 30 46 PM" src="https://github.com/user-attachments/assets/0dc4ad58-9daf-43a7-8bed-3296c95d1400" />  
+
+Rembg:  
+
+This was brought up as the cheapest option on the market. For 10,000 removals a month it is 140 euros. There are 60 free credits monthly which can be used for testing prior to making a decision on if the cost is worth it.  
+
+https://www.rembg.com/en/background-removal  
+
+<img width="1439" alt="Screenshot 2025-05-21 at 3 34 36 PM" src="https://github.com/user-attachments/assets/88e96874-0bd9-4e70-b9c6-5f7a8c3037a8" />  
+
+Benchmark a Reddit user created:  
+
+https://huggingface.co/spaces/bgsys/background-removal-arena  
+
+<img width="1439" alt="Screenshot 2025-05-21 at 3 31 52 PM" src="https://github.com/user-attachments/assets/12450eaa-ce94-4757-8caf-b15aa7bd37b6" />  
 
 
 Other cool clothing APIs:  
