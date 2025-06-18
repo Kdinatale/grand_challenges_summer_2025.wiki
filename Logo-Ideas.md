@@ -10,4 +10,8 @@ App art ideas:
 
 <img width="473" alt="Screenshot 2025-06-17 at 9 40 05 PM" src="https://github.com/user-attachments/assets/9e2165ae-3483-470c-a279-997606641336" />  
 
+<img width="243" alt="Screenshot 2025-06-18 at 12 55 45 AM" src="https://github.com/user-attachments/assets/574a005e-c6cf-43ab-af22-ed4b0a05b49d" />  
+
+
+
 
