@@ -1,4 +1,4 @@
-# 7/3/2025  
+# 6/3/2025  
 
 
 For Grand Challenge project, I am not expected to put something in the market place. Making a mobile app and putting it on Google Play and/or Apple Store takes a significant amount of time.  
@@ -90,3 +90,35 @@ Clip
 Look into ComfyUI
 
 
+7/11/25
+Spring Boot Import Learning Points: 
+Inversion of control
+Injecting objects during runtime
+Annotation based configuration
+
+If you follow convention over configuration learning hurdle shouldn't be too bad.
+There is a plain old Java object
+Annotations and routing 
+
+Make sure you use the correct Java and Spring Boot versions 
+Need to use Java EE for Spring
+
+There are Spring Tools for Eclipse
+
+Mobile app or Webpage: 
+Could make a mobile facing website 
+Responsive to screen size. On a big screen it takes up the full page, on a smaller device these objects are placed vertically. 
+
+Can use libraries with built in responsiveness so you don't have to handle yourself.
+
+How would you handle images to adapt to different screen sizes? Percentage fill of where you want to position the element
+
+Set aside size of image window (example 70% of width and height of page)
+
+Could use Django or Spring Boot - Professor Obermyer would help learn along the way
+
+MongoDB - json documents. The general design focuses on performance. Performance will have eventual consistency on order of a second. Do not expect us to engineer for performance in Grand Challenges.  
+
+React Native is difficulty to debug
+
+Would need to set up a server if I wanted to do CD. Not necessary for this project but could be good to learn. Okay to just work locally. 
