@@ -17,3 +17,55 @@ I also can't decide what level of the profile should have the ability to be pers
 
 Still unsure about the navigation idea I had. I thought I could create an enumeration for the browser search section. So that it looks like a website url but the only options are limited between things like feed, closet, profile, etc.  
 
+Webpage Wireframes:  
+  
+Log In -  
+  
+<img width="506" height="340" alt="Screenshot 2025-07-21 at 10 46 18 PM" src="https://github.com/user-attachments/assets/438deb8c-e584-4342-ad78-760578e99cbf" />  
+
+Sign Up -  
+  
+<img width="506" height="340" alt="Screenshot 2025-07-21 at 10 46 47 PM" src="https://github.com/user-attachments/assets/a32b34ef-42de-4732-a605-380c0e1522cd" />  
+  
+Profile Page -   
+  
+<img width="506" height="340" alt="Screenshot 2025-07-21 at 10 47 12 PM" src="https://github.com/user-attachments/assets/32085dbd-b2a4-4744-b7c2-bf5ad17a2fbe" />  
+  
+Profile Page ~ Link to Closet -  
+  
+<img width="506" height="340" alt="Screenshot 2025-07-21 at 10 47 39 PM" src="https://github.com/user-attachments/assets/1c2a174e-4952-4aa1-b1cc-31ebab07acee" />  
+  
+View Closet -  
+  
+<img width="641" height="426" alt="Screenshot 2025-07-21 at 10 48 21 PM" src="https://github.com/user-attachments/assets/5c8e7572-47b1-47db-a5a9-6ec6682acf90" />  
+
+Hover to View Item Details -  
+   
+<img width="641" height="426" alt="Screenshot 2025-07-21 at 10 49 05 PM" src="https://github.com/user-attachments/assets/1b8b6b5d-2915-4d5d-9d1c-813fd0dda312" />  
+  
+Detail View Page with Enabled Request to Borrow -  
+  
+<img width="494" height="329" alt="Screenshot 2025-07-21 at 10 49 47 PM" src="https://github.com/user-attachments/assets/5110b0e6-f942-4c5c-a870-cd5c72af672b" />  
+  
+Detail View Page with Enabled Request to Borrow -   
+ 
+<img width="494" height="319" alt="Screenshot 2025-07-21 at 10 50 34 PM" src="https://github.com/user-attachments/assets/7ae9c5a5-c968-4bac-b366-e666d0451537" />  
+
+Post Voting -  
+  
+<img width="765" height="512" alt="Screenshot 2025-07-21 at 11 26 11 PM" src="https://github.com/user-attachments/assets/2e8e04f5-bf9f-4a5e-8cae-d7fd7b9b7637" />  
+  
+<img width="765" height="512" alt="Screenshot 2025-07-21 at 11 26 36 PM" src="https://github.com/user-attachments/assets/108ad717-1f22-4492-b023-19d666e3c00c" />  
+  
+Post a Preview for advice -  
+  
+<img width="765" height="512" alt="Screenshot 2025-07-21 at 11 26 57 PM" src="https://github.com/user-attachments/assets/b2fbc066-ea26-4c0f-8edd-1ac47bbc2b35" />   
+
+
+
+
+
+
+
+
+
